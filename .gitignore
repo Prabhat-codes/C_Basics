@@ -1,0 +1,11 @@
+# build output
+*.o
+*.obj
+*.exe
+*.out
+# compiled programs without an extension (Linux)
+main
+# editor and IDE files
+.vs/
+*.depend
+*.layout

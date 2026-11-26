@@ -4,7 +4,7 @@ int main()
 printf("Give a number even or odd will be checked");
 int n;
 scanf("%d",&n);
-if(n%2==0N)
+if(n%2==0)
 {
 printf("even");
 }
